@@ -547,7 +547,7 @@ function renderCart(){
   document.getElementById('cartBtn').setAttribute('aria-label','Open cart, '+count+' items');
   var barCall=document.getElementById('barCall'),barCart=document.getElementById('barCart');
   barCall.hidden=count>0; barCart.hidden=count===0;
-  barCart.textContent='View cart ('+count+')'+(sub>0?' · '+inr(sub):'');
+  barCart.textContent='View cart ('+count+')';
   renderCardActions();
   var box=document.getElementById('cartItems'),summary=document.getElementById('cartSummary');
   if(count===0){
